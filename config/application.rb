@@ -9,7 +9,7 @@ module Framework
       GJ_CONFIG_ATTRS = %i[
         execution_mode
         queue_string
-        max_threads
+        threads
         poll_interval
         max_cache
         shutdown_timeout
@@ -19,7 +19,6 @@ module Framework
         cleanup_preserved_jobs_before_seconds_ago
         cleanup_interval_jobs
         cleanup_interval_seconds
-        inline_execution_respects_schedule?
       ].freeze
 
       def log_good_job_config!
